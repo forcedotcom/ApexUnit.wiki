@@ -1,4 +1,4 @@
-Welcome to the ApexUnit wiki!
+![ApexUnit](https://github.com/forcedotcom/ApexUnit/blob/master/ApexUnit_Logo.png)Welcome to the ApexUnit wiki!
 ApexUnit
 ========
 
