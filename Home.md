@@ -1,7 +1,6 @@
 
 ApexUnit
 ========
-![ApexUnit](https://github.com/forcedotcom/ApexUnit/blob/master/ApexUnit_Logo.png)
 
 ## What is ApexUnit?
 ApexUnit is a powerful continuous integration tool for Force.com platform. ApexUnit is a Java application and it leverages the features exposed by the Force.com platform to queue and submit Apex tests for execution. Force.com tooling API's are used for fetching code coverage results. ApexUnit is intended to exercise integrated Force.com objects functionality through APIs beneath the Force.com UI layer.
