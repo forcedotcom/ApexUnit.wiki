@@ -5,4 +5,4 @@
 - Please feel free to suggest resolutions to the open issues.
 
 
-External contributors will be required to sign a Contributor's License Agreement. You can find the CLA form [here](https://github.com/forcedotcom/ApexUnit/blob/master/SFDC_CLA.pdf). Please sign, scan, and email to [Salesforce.com open source core team](osscore@salesforce.com). We look forward to collaborating with you!
+External contributors will be required to sign a Contributor's License Agreement. You can find the CLA form [here](https://github.com/forcedotcom/ApexUnit/blob/master/SFDC_CLA.pdf). Please print, sign, scan, and email to osscore@salesforce.com. We look forward to collaborating with you!
