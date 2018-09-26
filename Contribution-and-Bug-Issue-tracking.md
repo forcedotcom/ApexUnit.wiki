@@ -5,4 +5,4 @@
 - Please feel free to suggest resolutions to the open issues.
 
 
-All contributors must sign a [Contributor License Agreement ](https://cla.salesforce.com/sign-cla). 
+All contributors must sign a [Contributor License Agreement ](https://cla.salesforce.com/sign-cla). Signing the CLA is a one time thing for your first pull request. If you haven't signed it before, wait a few minutes and a bot will comment on your pull request with instructions.
